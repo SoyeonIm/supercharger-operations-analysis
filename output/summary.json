@@ -1,0 +1,308 @@
+{
+  "directory_rows": {
+    "en": 186,
+    "ko": 186
+  },
+  "detail_rows": 28,
+  "site_ids": 17,
+  "paired_sites": 11,
+  "capacity_matches": 11,
+  "shared_address_groups": 1,
+  "exception_counts": {
+    "ACCESS_DETAIL_GAP": 6,
+    "ACCESS_WINDOW": 2,
+    "CONNECTOR_OVERCOUNT": 2,
+    "MULTI_ADDRESS": 2,
+    "POSTCODE_FORMAT": 18,
+    "SHARED_ADDRESS": 1
+  },
+  "exceptions": [
+    {
+      "rule": "MULTI_ADDRESS",
+      "record": "en:15",
+      "observed": "Gapyeong, South Korea - Gapyeong Rest Area (Chuncheon) | 2 address blocks",
+      "review_action": "Verify each directional site ID; never count directory headings as sites.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "en:51",
+      "observed": "782 Bangjeol-ri, Yeongwol-gun, Gangwon-do 230887",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "en:81",
+      "observed": "590-3 Gahak-ri, Songak-eup, Dangjin-si, Chungcheongnam-do 343-822",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "en:87",
+      "observed": "160 Dongtanyuk-ro, Hwaseong, GYEONGGI-DO 445-150",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "en:108",
+      "observed": "521 Teheran-ro, Gangnam-gu 521, Seoul, Seoul 6164",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "en:115",
+      "observed": "10 Gukjegeumyung-ro, Yeongdeungpo-gu, Seoul, Seoul 7326",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "en:136",
+      "observed": "640 Jorye-dong, Suncheon-si, Jeollanam-do 540-964",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "en:152",
+      "observed": "35-10 Eupnae-ri, Uljin-gun, Gyeongsangbuk-do 767801",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "en:175",
+      "observed": "532 Baekhyeon-dong, Seongnam-si, GYEONGGI-DO 463-420",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "en:178",
+      "observed": "534 Baekhyeon-dong, Seongnam-si, GYEONGGI-DO 463-420",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "MULTI_ADDRESS",
+      "record": "ko:15",
+      "observed": "경기 가평 - 가평휴게소(춘천방향) | 2 address blocks",
+      "review_action": "Verify each directional site ID; never count directory headings as sites.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "ACCESS_WINDOW",
+      "record": "ko:42",
+      "observed": "원주 - AK플라자: 08:00~23:00",
+      "review_action": "Check effective period and property access before publishing 24/7 status.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "ko:51",
+      "observed": "강원도 영월군 782 방절리 230887",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "ko:81",
+      "observed": "충청남도 당진시 590-3 가학리 343-822",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "ko:87",
+      "observed": "경기도 화성시 160 동탄역로 445-150",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "ko:108",
+      "observed": "서울특별시 521 테헤란로 6164",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "ko:115",
+      "observed": "서울특별시 10 국제금융로 7326",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "ko:136",
+      "observed": "Jeollanam-do 전라남도 순천시 640 조례동 540-964",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "ko:152",
+      "observed": "경상북도 울진군 1123 죽변면 울진북로 767801",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "ACCESS_WINDOW",
+      "record": "ko:155",
+      "observed": "의왕 - 롯데프리미엄아울렛: 09:30~21:30",
+      "review_action": "Check effective period and property access before publishing 24/7 status.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "ko:175",
+      "observed": "경기도 성남시 166 판교역로 463-420",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "POSTCODE_FORMAT",
+      "record": "ko:178",
+      "observed": "경기도 성남시 534 백현동 463-420",
+      "review_action": "Validate against current address master; preserve original value.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea"
+      ]
+    },
+    {
+      "rule": "SHARED_ADDRESS",
+      "record": "2,23",
+      "observed": "Deokpyeong Rest Area, South Korea - Gangneung / Deokpyeong Rest Area, South Korea - Incheon",
+      "review_action": "Retain separate identities until site IDs and locations reconcile.",
+      "source_urls": [
+        "https://www.tesla.com/findus/list/superchargers/South%20Korea"
+      ]
+    },
+    {
+      "rule": "ACCESS_DETAIL_GAP",
+      "record": "31754",
+      "observed": "서울 종각 - 센트로폴리스 | floor: EN not displayed / KO ['B6F'], zone: EN not displayed / KO ['C13'], ramp_note: EN not displayed / KO True",
+      "review_action": "Verify driver-facing entry instructions in all relevant channels; do not infer closed status.",
+      "source_urls": [
+        "https://www.tesla.com/findus/location/supercharger/31754",
+        "https://www.tesla.com/ko_kr/findus/location/supercharger/31754"
+      ]
+    },
+    {
+      "rule": "ACCESS_DETAIL_GAP",
+      "record": "31782",
+      "observed": "성남 분당 - 한국잡월드 | parking: EN not displayed / KO ['2']",
+      "review_action": "Verify driver-facing entry instructions in all relevant channels; do not infer closed status.",
+      "source_urls": [
+        "https://www.tesla.com/findus/location/supercharger/31782",
+        "https://www.tesla.com/ko_KR/findus/location/supercharger/31782"
+      ]
+    },
+    {
+      "rule": "ACCESS_DETAIL_GAP",
+      "record": "32964",
+      "observed": "화성 동탄 - 그란비아스타 | floor: EN not displayed / KO ['B2F']",
+      "review_action": "Verify driver-facing entry instructions in all relevant channels; do not infer closed status.",
+      "source_urls": [
+        "https://www.tesla.com/findus/location/supercharger/32964",
+        "https://www.tesla.com/ko_KR/findus/location/supercharger/32964"
+      ]
+    },
+    {
+      "rule": "ACCESS_DETAIL_GAP",
+      "record": "seoulgangseosupercharger",
+      "observed": "서울 김포공항 - 롯데몰 | floor: EN not displayed / KO ['P1F'], zone: EN not displayed / KO ['A15'], gate: EN not displayed / KO ['1']",
+      "review_action": "Verify driver-facing entry instructions in all relevant channels; do not infer closed status.",
+      "source_urls": [
+        "https://www.tesla.com/en_MO/findus/location/supercharger/seoulgangseosupercharger",
+        "https://www.tesla.com/ko_KR/findus/location/supercharger/seoulgangseosupercharger"
+      ]
+    },
+    {
+      "rule": "ACCESS_DETAIL_GAP",
+      "record": "seouljamsilsupercharger",
+      "observed": "서울 잠실 - 롯데월드타워 | floor: EN not displayed / KO ['B3F']",
+      "review_action": "Verify driver-facing entry instructions in all relevant channels; do not infer closed status.",
+      "source_urls": [
+        "https://www.tesla.com/findus/location/supercharger/seouljamsilsupercharger",
+        "https://www.tesla.com/ko_KR/findus/location/supercharger/seouljamsilsupercharger"
+      ]
+    },
+    {
+      "rule": "ACCESS_DETAIL_GAP",
+      "record": "seoulsongpaolympicparksupercharger",
+      "observed": "서울 잠실 - 롯데월드 | floor: EN not displayed / KO ['B3F']",
+      "review_action": "Verify driver-facing entry instructions in all relevant channels; do not infer closed status.",
+      "source_urls": [
+        "https://www.tesla.com/findus/location/supercharger/seoulsongpaolympicparksupercharger",
+        "https://www.tesla.com/ko_KR/findus/location/supercharger/seoulsongpaolympicparksupercharger"
+      ]
+    },
+    {
+      "rule": "CONNECTOR_OVERCOUNT",
+      "record": "450864",
+      "observed": "Physical stalls 8; connector entries 16",
+      "review_action": "Maintain separate stall and connector grain; never sum alternative connector counts.",
+      "source_urls": [
+        "https://www.tesla.com/ko_KR/findus/location/supercharger/450864",
+        "https://www.plugshare.com/location/2420171"
+      ]
+    },
+    {
+      "rule": "CONNECTOR_OVERCOUNT",
+      "record": "463019",
+      "observed": "Physical stalls 8; connector entries 16",
+      "review_action": "Maintain separate stall and connector grain; never sum alternative connector counts.",
+      "source_urls": [
+        "https://www.tesla.com/findus/location/supercharger/463019",
+        "https://www.plugshare.com/location/2420170"
+      ]
+    }
+  ]
+}
