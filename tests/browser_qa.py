@@ -38,7 +38,7 @@ def main():
                 page.locator("#scenario").select_option("availability")
                 expect(page.locator("#decision")).to_have_text("READY")
                 assert page.locator("#visuals img, #geography img").evaluate_all("imgs => imgs.every(i => i.complete && i.naturalWidth > 0)"), "missing visual asset"
-                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), page.evaluate("""() => ({width: innerWidth, scrollWidth: document.documentElement.scrollWidth, candidates: [...document.querySelectorAll('main, section, .split, .case, .benchmark, .tablewrap, .simulator')].filter(e => e.getBoundingClientRect().right > innerWidth).map(e => ({class: e.className, id: e.id, right: e.getBoundingClientRect().right}))})""")
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), page.evaluate("""() => ({width: innerWidth, scrollWidth: document.documentElement.scrollWidth, candidates: [...document.querySelectorAll('*')].filter(e => e.getBoundingClientRect().right > innerWidth).slice(0,40).map(e => ({tag:e.tagName, class:typeof e.className==='string'?e.className:'svg', id:e.id, right:e.getBoundingClientRect().right, parent:e.parentElement?.className}))})""")
                 assert not errors, errors
                 print(f"PASS report {width}×{height}: both datasets, filters, layout")
                 page.close()
