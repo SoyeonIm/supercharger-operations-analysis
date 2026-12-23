@@ -49,7 +49,7 @@
 - 수도권 접근 안내 차이가 확인된 6개 Site ID를 Open Charge Map 좌표와 연결해 실지리 지도 및 필드별 비교표를 만들었습니다. 제3자 POI좌표는 실제 차량 진입구 또는 실시간 상태가 아닙니다.
 - 실외 Tesla 충전소(미국)와 지하 일반 EV 충전면(노르웨이)의 사진은 현장 구조의 예시이며 국내 문제의 증거가 아닙니다.
 - 부지 검토 → 설계·인허가 → 공사 → 개통 검수 → 운영의 단계별 승인 기준은 제안 프레임워크입니다. 실제 Tesla 내부 프로세스나 확정된 원인으로 단정하지 않습니다.
-- 31개 규칙 검토 레코드는 목록 행·Site ID·주소 그룹 등 서로 다른 단위를 합산한 수입니다. 실제 장애 건수 또는 고유 충전소 수가 아닙니다.
+- 31개 규칙 검토 레코드는 주소 블록·목록 행·Site ID·주소 그룹 등 서로 다른 단위를 합산한 수입니다. 실제 장애 건수 또는 고유 충전소 수가 아닙니다.
 
 **지도·사진 출처:** [geoBoundaries KOR ADM1](https://www.geoboundaries.org/api/current/gbOpen/KOR/ADM1/) (Natural Earth, public domain), [Open Charge Map](https://openchargemap.org/site/about) (CC BY 4.0; 개별 POI 출처는 보고서), [Inyokern Tesla Supercharger](https://commons.wikimedia.org/wiki/File:Tesla_Supercharger_Inyokern_California_2026_dllu.jpg) (Daniel Lu, CC BY-SA 4.0), [Bergen Klostergarasjen](https://commons.wikimedia.org/wiki/File:KLOSTERGARASJEN_bilparkering_d%C3%B8gn%C3%A5pent_parkeringsanlegg_P-hus_plan_E_ladestasjoner_for_elbiler_(24-hour_open_underground_garage_940_parking_spots_charging_stations_for_electrical_cars)_BERGEN_NORWAY_2025-09-25_IMG_2761.jpg) (Wolfmann, CC BY 4.0).
 
