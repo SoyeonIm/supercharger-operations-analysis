@@ -29,6 +29,15 @@ def main():
                 page.locator("#voc-filters button[data-rule=all]").click()
                 expect(page.locator("#voc-rows tr")).to_have_count(13)
                 expect(page.locator("#records tr")).to_have_count(6)
+                expect(page.locator("#audit-chart .audit-line")).to_have_count(6)
+                expect(page.locator("#geography tbody tr")).to_have_count(6)
+                expect(page.locator("#decision")).to_have_text("READY")
+                page.locator("#scenario").select_option("policy")
+                expect(page.locator("#decision")).to_have_text("HOLD")
+                expect(page.locator("#sim-reason")).to_contain_text("policy_version")
+                page.locator("#scenario").select_option("availability")
+                expect(page.locator("#decision")).to_have_text("READY")
+                assert page.locator("#visuals img, #geography img").evaluate_all("imgs => imgs.every(i => i.complete && i.naturalWidth > 0)"), "missing visual asset"
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "horizontal overflow"
                 assert not errors, errors
                 print(f"PASS report {width}×{height}: both datasets, filters, layout")

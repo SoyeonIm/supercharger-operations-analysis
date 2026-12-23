@@ -37,8 +37,10 @@ def validate_release(master, surfaces, now, freshness_minutes=10):
     flags = []
     def flag(code, channel):
         flags.append({"code":code,"channel":channel})
-    if not all(master.get(x) for x in ("site_id","release_version","entrance","access_hours","policy_version")):
+    if not all(master.get(x) for x in ("site_id","release_version","entrance","access_hours","policy_version","eligibility")):
         flag("MASTER_INCOMPLETE","master")
+    if type(master.get("stalls")) is not int or master["stalls"] <= 0:
+        flag("INVALID_MASTER_CAPACITY","master")
     if master.get("physical_ready") is not True:
         flag("PHYSICAL_NOT_READY","master")
     for ch in ("app","vehicle","web"):
@@ -51,11 +53,15 @@ def validate_release(master, surfaces, now, freshness_minutes=10):
         if s.get("published") is not True:
             flag("NOT_PUBLISHED",ch)
         if not s.get("observed_at"):
-            flag("TIMESTAMP_MISSING",ch); continue
-        age = now - parse_ts(s["observed_at"])
-        if age < timedelta(0) or age > timedelta(minutes=freshness_minutes):
-            flag("STALE_OR_FUTURE",ch)
-        if not isinstance(s.get("available"),int) or not isinstance(s.get("total"),int) or not 0 <= s["available"] <= s["total"]:
+            flag("TIMESTAMP_MISSING",ch)
+        else:
+            try:
+                age = now - parse_ts(s["observed_at"])
+                if age < timedelta(0) or age > timedelta(minutes=freshness_minutes):
+                    flag("STALE_OR_FUTURE",ch)
+            except (TypeError, ValueError):
+                flag("TIMESTAMP_INVALID",ch)
+        if type(s.get("available")) is not int or type(s.get("total")) is not int or not 0 <= s["available"] <= s["total"]:
             flag("INVALID_CAPACITY",ch)
         elif s["total"] != master.get("stalls"):
             flag("STALL_COUNT_MISMATCH",ch)

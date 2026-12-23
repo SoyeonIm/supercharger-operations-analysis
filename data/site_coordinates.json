@@ -1,0 +1,8 @@
+[
+  {"site_id":"seoulgangseosupercharger","label":"김포공항 롯데몰","lat":37.563265,"lon":126.803108,"ocm_id":302866,"marker":"1"},
+  {"site_id":"31754","label":"종각 센트로폴리스","lat":37.5717,"lon":126.9834,"ocm_id":302882,"marker":"2"},
+  {"site_id":"seouljamsilsupercharger","label":"잠실 롯데월드타워","lat":37.5132356,"lon":127.1024178,"ocm_id":302869,"marker":"3"},
+  {"site_id":"seoulsongpaolympicparksupercharger","label":"잠실 롯데월드","lat":37.5121,"lon":127.0992,"ocm_id":302868,"marker":"4"},
+  {"site_id":"31782","label":"성남 한국잡월드","lat":37.377553,"lon":127.105428,"ocm_id":302850,"marker":"5"},
+  {"site_id":"32964","label":"동탄 그란비아스타","lat":37.1934,"lon":127.0999,"ocm_id":302815,"marker":"6"}
+]

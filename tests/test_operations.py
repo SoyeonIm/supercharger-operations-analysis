@@ -35,6 +35,22 @@ class TestOperations(unittest.TestCase):
     def test_access_mismatch(self):
         self.surfaces["app"]["entrance"]="gate B"
         self.assertEqual(self.check()["decision"],"HOLD")
+    def test_missing_eligibility(self):
+        self.master.pop("eligibility")
+        self.assertIn({"code":"MASTER_INCOMPLETE","channel":"master"},self.check()["flags"])
+    def test_bad_timestamp(self):
+        self.surfaces["app"]["observed_at"]="not a date"
+        self.assertIn({"code":"TIMESTAMP_INVALID","channel":"app"},self.check()["flags"])
+    def test_missing_time_does_not_skip_capacity(self):
+        self.surfaces["app"].pop("observed_at")
+        self.surfaces["app"]["available"]=9
+        self.assertEqual({x["code"] for x in self.check()["flags"]},{"TIMESTAMP_MISSING","INVALID_CAPACITY"})
+    def test_bool_not_capacity(self):
+        self.surfaces["app"]["available"]=True
+        self.assertEqual(self.check()["decision"],"HOLD")
+    def test_invalid_master_stalls(self):
+        self.master["stalls"]=0
+        self.assertIn({"code":"INVALID_MASTER_CAPACITY","channel":"master"},self.check()["flags"])
     def test_classification(self):
         cases=json.loads(Path("data/customer_cases.json").read_text())
         r=summarize(cases)

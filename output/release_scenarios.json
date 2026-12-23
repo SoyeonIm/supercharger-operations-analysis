@@ -1,0 +1,416 @@
+{
+  "as_of": "2026-12-24T03:00:00+00:00",
+  "freshness_minutes": 10,
+  "scenarios": [
+    {
+      "id": "ready",
+      "label": "모든 검증 조건 충족",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": true,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        }
+      },
+      "action": "모든 채널 게시본 대사 완료",
+      "decision": "READY",
+      "flags": []
+    },
+    {
+      "id": "policy",
+      "label": "차량 정책 버전 이전 상태",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": true,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p1",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        }
+      },
+      "action": "차량 정책 최신본 게시 후 재검증",
+      "decision": "HOLD",
+      "flags": [
+        {
+          "code": "FIELD_MISMATCH:policy_version",
+          "channel": "vehicle"
+        }
+      ]
+    },
+    {
+      "id": "stale",
+      "label": "앱 관측값 11분 경과",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": true,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T02:49:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        }
+      },
+      "action": "최신 앱 상태 수집 후 재검증",
+      "decision": "HOLD",
+      "flags": [
+        {
+          "code": "STALE_OR_FUTURE",
+          "channel": "app"
+        }
+      ]
+    },
+    {
+      "id": "physical",
+      "label": "현장 승인 미완료",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": false,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        }
+      },
+      "action": "현장 승인 담당자 확인",
+      "decision": "HOLD",
+      "flags": [
+        {
+          "code": "PHYSICAL_NOT_READY",
+          "channel": "master"
+        }
+      ]
+    },
+    {
+      "id": "availability",
+      "label": "차량 가용 수만 다름",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": true,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 2,
+          "total": 8
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        }
+      },
+      "action": "동적 수치 차이만으로 오류 확정하지 않음",
+      "decision": "READY",
+      "flags": []
+    },
+    {
+      "id": "entrance",
+      "label": "웹 진입 안내 누락",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": true,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        }
+      },
+      "action": "웹 진입 안내 복구 후 재검증",
+      "decision": "HOLD",
+      "flags": [
+        {
+          "code": "FIELD_MISMATCH:entrance",
+          "channel": "web"
+        }
+      ]
+    },
+    {
+      "id": "capacity",
+      "label": "앱 가용 수가 총량 초과",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": true,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 9,
+          "total": 8
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8
+        }
+      },
+      "action": "용량 집계 로직 및 원천 데이터 확인",
+      "decision": "HOLD",
+      "flags": [
+        {
+          "code": "INVALID_CAPACITY",
+          "channel": "app"
+        }
+      ]
+    }
+  ]
+}

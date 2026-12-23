@@ -29,12 +29,12 @@
 - 주차 정책은 부지 운영자의 변경 시점 및 유효 조건과 연결해야 합니다.
 - App / Vehicle / Web의 고정 필드는 master 버전과 대사하고, 동적 가용 수는 관측 시각을 기준으로 처리합니다.
 
-자동화 구현: `validate_release()`에서 물리적 준비, 사이트·접근 정보·정책 버전, 채널 게시 여부, 관측 시각, 용량 정합성을 검사하고 HOLD 사유를 출력합니다. 18개 회귀 테스트로 검증했으며, 라이브 시스템 연동은 포함하지 않습니다.
+자동화 구현: `validate_release()`에서 물리적 준비, 사이트·접근 정보·정책 버전, 채널 게시 여부, 관측 시각, 용량 정합성을 검사하고 HOLD 사유를 출력합니다. 정상·정책 불일치·시각 지연·현장 미승인 등 검사 시나리오 및 회귀 테스트로 검증하며, 라이브 시스템 연동은 포함하지 않습니다.
 
 
 ## Root-cause framework & spatial evidence
 
-보고서 06–08절에서 운영 문제를 **현상 → 원인 가설 → 제안 통제 → 검증 데이터**로 연결했습니다.
+보고서에서 운영 문제를 **현상 → 원인 가설 → 제안 통제 → 검증 데이터**로 연결했습니다.
 
 | 분석 축 | 검증할 현상 | 자동화 통제 제안 | 필요한 데이터 |
 |---|---|---|---|
@@ -44,7 +44,15 @@
 | Host policy | 주차 요금 또는 운영시간 변경 | 유효일 기준 정책 변경 감지 및 재검수 | site host 정책·시행일 |
 | Session | 충전 시작 실패 원인 불명확 | 세션 상태·실패 코드·시작 지연 모니터링 | 인증·전력공급 이벤트 로그 |
 
-방향별 Site ID 도식은 **지리 지도가 아닌 개념 관계도**이며, 실제 좌표를 확보한 뒤 진입구/충전면 레이어로 확장할 수 있습니다. 새로운 분석의 자동화 규칙은 운영 개선 제안이며 실제 Tesla 내부 프로세스 또는 원인으로 단정하지 않습니다.
+### Spatial evidence & deployment lifecycle
+
+- 수도권 접근 안내 차이가 확인된 6개 Site ID를 Open Charge Map 좌표와 연결해 실지리 지도 및 필드별 비교표를 만들었습니다. 제3자 POI좌표는 실제 차량 진입구 또는 실시간 상태가 아닙니다.
+- 실외 Tesla 충전소(미국)와 지하 일반 EV 충전면(노르웨이)의 사진은 현장 구조의 예시이며 국내 문제의 증거가 아닙니다.
+- 부지 검토 → 설계·인허가 → 공사 → 개통 검수 → 운영의 단계별 승인 기준은 제안 프레임워크입니다. 실제 Tesla 내부 프로세스나 확정된 원인으로 단정하지 않습니다.
+- 31개 규칙 검토 레코드는 목록 행·Site ID·주소 그룹 등 서로 다른 단위를 합산한 수입니다. 실제 장애 건수 또는 고유 충전소 수가 아닙니다.
+
+**지도·사진 출처:** [geoBoundaries KOR ADM1](https://www.geoboundaries.org/api/current/gbOpen/KOR/ADM1/) (Natural Earth, public domain), [Open Charge Map](https://openchargemap.org/site/about) (CC BY 4.0; 개별 POI 출처는 보고서), [Inyokern Tesla Supercharger](https://commons.wikimedia.org/wiki/File:Tesla_Supercharger_Inyokern_California_2026_dllu.jpg) (Daniel Lu, CC BY-SA 4.0), [Bergen Klostergarasjen](https://commons.wikimedia.org/wiki/File:KLOSTERGARASJEN_bilparkering_d%C3%B8gn%C3%A5pent_parkeringsanlegg_P-hus_plan_E_ladestasjoner_for_elbiler_(24-hour_open_underground_garage_940_parking_spots_charging_stations_for_electrical_cars)_BERGEN_NORWAY_2025-09-25_IMG_2761.jpg) (Wolfmann, CC BY 4.0).
+
 
 ## Workflow
 
@@ -66,6 +74,7 @@ Python 3.12, SQLite, unittest, GitHub Actions. 분석과 단위 테스트는 외
 ```bash
 python src/audit.py
 python src/operations.py
+python src/analysis.py
 python -m unittest discover -s tests -v
 ```
 
@@ -73,6 +82,9 @@ python -m unittest discover -s tests -v
 - `data/customer_cases.json`: 국내·해외 이용자 사례 13건 및 출처
 - `src/operations.py`: 사례 분류 및 개통 검증 규칙
 - `output/customer_analysis.json`: 사례 집계 및 검증 영역
+- `src/analysis.py`: 지리 지도 및 가상 개통 검증 시나리오 생성
+- `data/site_coordinates.json`, `data/kor-adm1.geojson`: POI 좌표 및 행정 경계
+- `output/access_map.svg`, `output/release_scenarios.json`: 지도 및 검사 결과
 - `src/audit.py`: 식별자, 주소, 용량, 접근 정보 비교와 예외 분류
 - `output/summary.json`, `output/exceptions.csv`: 검증 결과
 - `index.html`: 분석 보고서
