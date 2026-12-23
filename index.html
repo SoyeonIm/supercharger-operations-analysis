@@ -15,6 +15,16 @@ main{max-width:1100px}
 .benchmark span{overflow-wrap:anywhere}
 @media(max-width:760px){.split,.map-panel,.photo-grid{grid-template-columns:minmax(0,1fr)}.matrix-grid,.decision-tree,.lifecycle,.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.sim-result>div{min-width:0;overflow-wrap:anywhere}.triage td{overflow-wrap:break-word}.section h2{overflow-wrap:anywhere}}
 @media(max-width:470px){.matrix-grid,.decision-tree,.lifecycle{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+main{width:100%;overflow-wrap:anywhere}
+.flow .step:after{display:none}
+.benchmark div{grid-template-columns:minmax(0,108px) minmax(0,1fr) 30px;gap:6px}
+.benchmark i{max-width:100%}
+.sim-result strong{min-width:0;flex-shrink:0}
+.sim-result>div{min-width:0;max-width:100%}
+.tablewrap td,.tablewrap th{overflow-wrap:anywhere}
+body{overflow-x:clip}
+}
 </style></head>
 <body><main>
 <header><div class="eyebrow">KOREA · CHARGING OPERATIONS</div><h1>Supercharger Deployment &amp; Operations Analysis</h1><p class="lead">충전소 개발부터 개통·운영까지, 물리적 설치와 운전자 정보의 정합성을 어떻게 확보할 수 있을까?</p><small>Soyeon Im · 2026.12.24 · Public data review</small></header><nav aria-label="보고서 목차"><a href="#lifecycle">개통 프로세스</a><a href="#audit-overview">데이터 분석</a><a href="#geography">현장 지도</a><a href="#customer">고객 사례</a><a href="#controls">자동화 검증</a><a href="#register">예외 목록</a></nav>
