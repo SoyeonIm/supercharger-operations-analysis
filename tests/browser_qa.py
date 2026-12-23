@@ -22,6 +22,9 @@ def main():
                 errors=[]
                 page.on("pageerror",lambda e:errors.append(str(e)))
                 page.goto(f"http://127.0.0.1:{server.server_port}/",wait_until="networkidle")
+                expect(page.locator("#operations .priority")).to_have_count(3)
+                expect(page.locator("#operations .kpi")).to_have_count(3)
+                expect(page.locator("footer, .eyebrow, .sources")).to_have_count(0)
                 expect(page.locator("#voc-rows tr")).to_have_count(13)
                 expect(page.locator("#voc-chart .voc-line")).to_have_count(5)
                 page.locator("#case-details summary").click()

@@ -1,7 +1,5 @@
 # Supercharger Deployment & Operations Analysis
 
-**Soyeon Im · Korea · 2026-12-24**
-
 [분석 보고서](https://soyeonim.github.io/supercharger-operations-analysis/)
 
 충전소의 물리적 개통뿐 아니라 운전자가 실제로 진입·이용할 수 있는 상태까지 확보하기 위해, 공개 자료에서 확인한 운영 리스크를 개통 검증 및 변경 관리 규칙으로 연결한 프로젝트입니다.
@@ -32,6 +30,12 @@ flowchart LR
 
 31개 검토 레코드는 주소 블록·목록 행·Site ID·주소 그룹 등 서로 다른 단위의 합이며, 장애 건수나 고유 충전소 수가 아닙니다. 선별 표본은 전체 네트워크의 오류율을 추정하지 않습니다. 고객 제보는 원인 확정이 아니라 가설 수립에 활용했습니다. 실제 Tesla 내부 데이터, 앱·차량 화면, 현장 장애 기록, 공사 일정, 운영 성과는 수집하지 않았습니다.
 
+## 운영 관리 제안
+
+- 프로젝트 일정: 전력 인입·시험 충전·개통의 선행 조건과 현장 승인 기준 관리.
+- Incident triage: 고객 이용 영향과 안전 위험에 따라 우선순위 설정, 담당 기능 배정, 복구 및 재검사.
+- KPI: Stall availability, session start success, 30일 재발률을 운영 로그와 티켓으로 측정하도록 정의. 실측 결과가 아닌 지표 설계입니다.
+
 ## 실행
 
 Python 3.12, SQLite, unittest, GitHub Actions. 브라우저 QA에는 Playwright와 Chromium이 필요합니다.
@@ -43,21 +47,11 @@ python src/analysis.py
 python -m unittest discover -s tests -v
 ```
 
-- `data/observations.json` — 원본 관측값 및 출처 URL
+- `data/observations.json` — 원본 관측값
+- `data/SOURCES.md` — 데이터 및 이미지·지도 이용 기록
 - `data/customer_cases.json` — 이용자 제보 및 확인 가설 13건
 - `data/site_coordinates.json`, `data/kor-adm1.geojson` — 공개 POI 좌표와 행정경계
 - `src/audit.py`, `src/operations.py`, `src/analysis.py` — 자료 비교, 개통 검사, 지도 및 가상 시나리오 생성
 - `output/` — 검토 CSV·JSON, 지도 SVG, 검사 결과
 - `index.html` — 분석 보고서
 - `tests/` — 단위 테스트 및 데스크톱·모바일 브라우저 QA
-
-## Sources
-
-[Tesla KR directory](https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea) · [Tesla EN directory](https://www.tesla.com/findus/list/superchargers/South%20Korea) · [PlugShare 강릉 방향](https://www.plugshare.com/location/2420170) · [PlugShare 인천 방향](https://www.plugshare.com/location/2420171) · [ChargeX KPI guide](https://driveelectric.gov/news/kpi-ev-playbook)
-
-지도: [geoBoundaries KOR ADM1](https://www.geoboundaries.org/api/current/gbOpen/KOR/ADM1/) (Natural Earth, public domain), [Open Charge Map](https://openchargemap.org/site/about) (CC BY 4.0, 개별 POI는 보고서에서 확인). 공개 POI는 정확한 차량 진입구나 현재 상태를 보장하지 않습니다.
-
-사진: 국내 일반 EV 충전시설의 참고 사례이며 분석 대상 Tesla 현장의 사진이 아닙니다.
-- [경기광주휴게소 광주방향, 2020](https://commons.wikimedia.org/wiki/File:2020-03-27_11.58.29_%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC%ED%9C%B4%EA%B2%8C%EC%86%8C_%EA%B4%91%EC%A3%BC%EB%B0%A9%ED%96%A5_%EC%A0%84%EA%B8%B0%EC%B0%A8_%EC%B6%A9%EC%A0%84%EC%86%8C.jpg) — 최광모, CC0
-- [제주도청, 2019](https://commons.wikimedia.org/wiki/File:%EC%A0%9C%EC%A3%BC%EB%8F%84%EC%B2%AD%EC%9D%98_%EC%A0%84%EA%B8%B0%EC%B0%A8_%EC%B6%A9%EC%A0%84%EC%86%8C.jpg) — 대한민국역사박물관 현대사아카이브, 공공누리 제1유형
-- 국내 Tesla 현장 기사 (사진 원문 링크): [서울 파르나스, 2017](https://zdnet.co.kr/view/?no=20170525131751) · [군산 주유소, 2019](https://zdnet.co.kr/view/?no=20190701102704)
