@@ -1,0 +1,190 @@
+{
+  "total": 13,
+  "market": {
+    "KR": 8,
+    "해외": 5
+  },
+  "controls": [
+    {
+      "id": "ACCESS_METADATA",
+      "label": "진입 정보",
+      "owner": "Deployment",
+      "check": "입구 좌표·층·구역·게이트 검토",
+      "count": 5
+    },
+    {
+      "id": "POLICY_VERSION",
+      "label": "주차·요금 조건",
+      "owner": "Site host / Pricing",
+      "check": "정책 시행일·단위·할인 조건 대사",
+      "count": 2
+    },
+    {
+      "id": "PHYSICAL_ACCESS",
+      "label": "현장 점유",
+      "owner": "Site host / Operations",
+      "check": "물리적 점유와 장비 가용 상태 분리",
+      "count": 1
+    },
+    {
+      "id": "SESSION_DIAGNOSTICS",
+      "label": "충전 세션",
+      "owner": "Charging service / Integration",
+      "check": "충전 시작 결과·오류 유형 분류",
+      "count": 2
+    },
+    {
+      "id": "CHANNEL_SYNC",
+      "label": "채널 동기화",
+      "owner": "Tools & Analytics / Vehicle UI",
+      "check": "동일 기준시점·버전 검증",
+      "count": 3
+    }
+  ],
+  "cases": [
+    {
+      "id": "KR01",
+      "market": "KR",
+      "site": "분당 한국잡월드",
+      "date": "2024-05-26",
+      "category": "ACCESS",
+      "observation": "이용자는 야간 접근과 무료주차를 긍정적으로 평가했으나 진입구를 찾기 어려웠다고 기록.",
+      "hypothesis": "건물 좌표와 차량 진입구 안내가 분리되어 있지 않을 가능성.",
+      "control": "ACCESS_METADATA",
+      "source": "https://www.elecvery.com/en/map/place/516f6f5f3394cce789e4cca743fcc169e2c368b99589d462efca791e69966aa9?placePath=%2Freview",
+      "site_id": "31782"
+    },
+    {
+      "id": "KR02",
+      "market": "KR",
+      "site": "서초 쌍용플래티넘",
+      "date": "2025-03-21",
+      "category": "ACCESS",
+      "observation": "지하 주차장 진입로가 좁고 급회전 구간이 있으며 회차 유예시간 일부가 진입에 소요됐다는 후기.",
+      "hypothesis": "출입구·램프 특성과 주차 조건이 경로 선택에 영향을 미칠 수 있음.",
+      "control": "ACCESS_METADATA",
+      "source": "https://www.elecvery.com/ko/map/place/476a9f5306da2ac97ba103f109feb299cad039a90d56510544d38a4b8d7df99b59a5ab70bfa3d29b8b7c1a14938f07ae?placePath=%2Freview"
+    },
+    {
+      "id": "KR03",
+      "market": "KR",
+      "site": "일산 N2Wash",
+      "date": "2023-07-24",
+      "category": "ACCESS",
+      "observation": "외부 내비게이션(TMAP) 경로가 다른 위치로 안내해 세차장을 목적지로 설정할 것을 제안한 후기.",
+      "hypothesis": "외부 지도 POI와 실제 접근 좌표의 정합성 확인 필요.",
+      "control": "ACCESS_METADATA",
+      "source": "https://www.elecvery.com/ko/map/place/96df0ecdad3841cb81a910416bb79e61411f18538b901f22116feec45c167128?placePath=%2Freview"
+    },
+    {
+      "id": "KR04",
+      "market": "KR",
+      "site": "광주 유스퀘어",
+      "date": "2024-09-21",
+      "category": "ACCESS",
+      "observation": "백화점 주차장 혼잡과 인접한 입구 때문에 충전소 진입이 어렵다는 후기.",
+      "hypothesis": "시설 내 접근 시간과 충전면 이용 가능 현황은 서로 다른 정보.",
+      "control": "ACCESS_METADATA",
+      "source": "https://www.elecvery.com/ko/map/place/013924dc640178f484141e661465ff3119d4eb8197b737599da3a49e5f590645?placePath=%2Freview"
+    },
+    {
+      "id": "KR05",
+      "market": "KR",
+      "site": "서울 신사",
+      "date": "2025-02-07",
+      "category": "PRICE",
+      "observation": "무료주차를 30분으로 예상했지만 실제 20분으로 확인했다는 후기.",
+      "hypothesis": "부지 운영자의 주차 정책 변경이 고객 접점에 늦게 반영될 수 있음.",
+      "control": "POLICY_VERSION",
+      "source": "https://www.elecvery.com/en/map/place/b04e665211cf7780e3168d34e3fb9d73?placePath=%2Freview"
+    },
+    {
+      "id": "KR06",
+      "market": "KR",
+      "site": "김포 카림에비뉴",
+      "date": "2022-08-28",
+      "category": "PRICE",
+      "observation": "무료 회차 종료와 제휴 매장 무료주차권의 이용 조건 때문에 주차비 확인이 필요하다는 후기.",
+      "hypothesis": "주차 할인은 전기요금과 별도 조건 및 시행일 관리가 필요.",
+      "control": "POLICY_VERSION",
+      "source": "https://www.elecvery.com/ko/map/place/e09fe4b37e51b9c059ddb47e6c4da40a?placePath=%2Freview"
+    },
+    {
+      "id": "KR07",
+      "market": "KR",
+      "site": "대구 수성",
+      "date": "2022-09-15",
+      "category": "AVAILABILITY",
+      "observation": "내연기관차의 충전면 점유 때문에 표시된 잔여 충전면을 실제로 이용하기 어렵다는 후기.",
+      "hypothesis": "장비가 대기 상태여도 주차면 접근 불가가 생길 수 있음.",
+      "control": "PHYSICAL_ACCESS",
+      "source": "https://www.elecvery.com/ko/map/place/5120e683c2d920bfcf2b2e504f5f44e3?placePath=%2Freview"
+    },
+    {
+      "id": "KR08",
+      "market": "KR",
+      "site": "태백 세이프타운",
+      "date": "2024-12-29",
+      "category": "SESSION",
+      "observation": "일부 충전면에서 충전 시작에 문제가 있었다는 후기.",
+      "hypothesis": "전력 공급·차량 협상·인증 등 세션 로그로 원인 구분 필요.",
+      "control": "SESSION_DIAGNOSTICS",
+      "source": "https://www.elecvery.com/ko/map/place/103514AA7E4229E23219CF2477BF94E7431A8E4C4B08C6CDB26504F60CB5FBA7?placePath=%2Freview"
+    },
+    {
+      "id": "GL01",
+      "market": "해외",
+      "site": "차량 UI / 앱",
+      "date": "2024-02-05",
+      "category": "SYNC",
+      "observation": "차량 소프트웨어 업데이트 이후 차량 지도에서 수퍼차저 표시가 사라졌지만 앱에서는 확인 가능했다는 보고.",
+      "hypothesis": "채널별 배포 버전·캐시·클라이언트 호환성 확인 필요.",
+      "control": "CHANNEL_SYNC",
+      "source": "https://www.reddit.com/r/TeslaLounge/comments/1ajsqf4"
+    },
+    {
+      "id": "GL02",
+      "market": "해외",
+      "site": "원격 상태 / 현장",
+      "date": "2024-03-22",
+      "category": "SYNC",
+      "observation": "현장에서 충전소를 이용하지 못했으나 앱과 내비게이션에서는 이용 가능으로 보였고 이후 임시 폐쇄로 표시됐다는 보고.",
+      "hypothesis": "현장 상태 확인 시각과 각 채널 게시 시각을 별도로 대사할 필요.",
+      "control": "CHANNEL_SYNC",
+      "source": "https://www.reddit.com/r/TeslaLounge/comments/1bl7ko1"
+    },
+    {
+      "id": "GL03",
+      "market": "해외",
+      "site": "영국 Alfreton",
+      "date": "2024-06-30",
+      "category": "ACCESS",
+      "observation": "야간 도착 후 잠긴 게이트 때문에 진입하지 못했다는 보고. 댓글에는 별도 호출 절차가 제시됨.",
+      "hypothesis": "개장 시간과 실제 접근 절차가 각각 확인되어야 함.",
+      "control": "ACCESS_METADATA",
+      "source": "https://www.reddit.com/r/TeslaLounge/comments/1ds8qav"
+    },
+    {
+      "id": "GL04",
+      "market": "해외",
+      "site": "미국 Camp Verde",
+      "date": "2026-03-19",
+      "category": "SYNC",
+      "observation": "타사 전기차 이용자가 Tesla 앱과 Supercharger.Info 앱의 충전면 안내가 달라 문의.",
+      "hypothesis": "외부 플랫폼의 동기화 시점과 차량별 접근 자격 기준이 다를 수 있음.",
+      "control": "CHANNEL_SYNC",
+      "source": "https://www.reddit.com/r/evcharging/comments/1ry4nnu/discrepancy_tesla_app_superchargerinfo_app/"
+    },
+    {
+      "id": "GL05",
+      "market": "해외",
+      "site": "타사 EV 충전",
+      "date": "2026-12-23",
+      "category": "SESSION",
+      "observation": "현대차 앱의 Plug & Charge 관련 일시적 장애 안내를 받았다는 이용자 보고.",
+      "hypothesis": "차량 제조사 인증 경로와 충전 네트워크 간 세션 시작 로그 확인 필요.",
+      "control": "SESSION_DIAGNOSTICS",
+      "source": "https://www.reddit.com/r/Ioniq5/comments/1yrjefm/supercharger_issue_with_plug_and_charger_now/"
+    }
+  ]
+}
