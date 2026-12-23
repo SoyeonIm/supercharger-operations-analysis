@@ -86,7 +86,7 @@ def main():
     out=ROOT/'output';out.mkdir(exist_ok=True)
     (out/'summary.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     with (out/'exceptions.csv').open('w',encoding='utf-8-sig',newline='') as f:
-        writer=csv.DictWriter(f,fieldnames=['rule','record','observed','review_action','source_urls'])
+        writer=csv.DictWriter(f,lineterminator='\n',fieldnames=['rule','record','observed','review_action','source_urls'])
         writer.writeheader()
         writer.writerows({**r,'source_urls':' | '.join(r['source_urls'])} for r in result['exceptions'])
     print(json.dumps({k:v for k,v in result.items() if k!='exceptions'},ensure_ascii=False,indent=2))
