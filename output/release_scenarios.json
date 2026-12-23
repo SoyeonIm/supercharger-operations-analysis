@@ -1,65 +1,14 @@
 {
   "as_of": "2026-12-24T03:00:00+00:00",
-  "freshness_minutes": 10,
+  "freshness_minutes": {
+    "app": 10,
+    "vehicle": 30,
+    "web": 60
+  },
   "scenarios": [
     {
-      "id": "ready",
-      "label": "모든 검증 조건 충족",
-      "master": {
-        "site_id": "DEMO-001",
-        "release_version": "v2",
-        "physical_ready": true,
-        "entrance": "Gate A / B2",
-        "access_hours": "24/7",
-        "policy_version": "p2",
-        "eligibility": "Tesla",
-        "stalls": 8
-      },
-      "surfaces": {
-        "app": {
-          "site_id": "DEMO-001",
-          "release_version": "v2",
-          "entrance": "Gate A / B2",
-          "access_hours": "24/7",
-          "policy_version": "p2",
-          "eligibility": "Tesla",
-          "published": true,
-          "observed_at": "2026-12-24T03:00:00+00:00",
-          "available": 4,
-          "total": 8
-        },
-        "vehicle": {
-          "site_id": "DEMO-001",
-          "release_version": "v2",
-          "entrance": "Gate A / B2",
-          "access_hours": "24/7",
-          "policy_version": "p2",
-          "eligibility": "Tesla",
-          "published": true,
-          "observed_at": "2026-12-24T03:00:00+00:00",
-          "available": 4,
-          "total": 8
-        },
-        "web": {
-          "site_id": "DEMO-001",
-          "release_version": "v2",
-          "entrance": "Gate A / B2",
-          "access_hours": "24/7",
-          "policy_version": "p2",
-          "eligibility": "Tesla",
-          "published": true,
-          "observed_at": "2026-12-24T03:00:00+00:00",
-          "available": 4,
-          "total": 8
-        }
-      },
-      "action": "모든 채널의 게시 정보 확인 완료",
-      "decision": "READY",
-      "flags": []
-    },
-    {
       "id": "policy",
-      "label": "차량에 이전 정책이 표시됨",
+      "label": "차량 정책 버전 불일치 · HOLD",
       "master": {
         "site_id": "DEMO-001",
         "release_version": "v2",
@@ -68,7 +17,8 @@
         "access_hours": "24/7",
         "policy_version": "p2",
         "eligibility": "Tesla",
-        "stalls": 8
+        "stalls": 8,
+        "parking_hint": "Zone C"
       },
       "surfaces": {
         "app": {
@@ -78,10 +28,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "vehicle": {
           "site_id": "DEMO-001",
@@ -90,10 +42,12 @@
           "access_hours": "24/7",
           "policy_version": "p1",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "web": {
           "site_id": "DEMO-001",
@@ -102,24 +56,39 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         }
       },
-      "action": "차량 정책 최신본 게시 후 재검증",
+      "action": "개통 보류 · Blocker 해결 후 재검증",
       "decision": "HOLD",
       "flags": [
         {
           "code": "FIELD_MISMATCH:policy_version",
           "channel": "vehicle"
         }
+      ],
+      "tickets": [
+        {
+          "id": "DEMO-001/vehicle/FIELD_MISMATCH:policy_version",
+          "severity": "BLOCKER",
+          "owner": "Vehicle UI",
+          "channel": "vehicle",
+          "code": "FIELD_MISMATCH:policy_version",
+          "expected": "p2",
+          "observed": "p1",
+          "action": "승인된 정책 버전 반영 및 요금·이용 조건 검증",
+          "due": "개통 승인 전"
+        }
       ]
     },
     {
-      "id": "stale",
-      "label": "앱 정보 갱신 후 11분 경과",
+      "id": "warning",
+      "label": "보조 주차 안내 누락 · WARNING",
       "master": {
         "site_id": "DEMO-001",
         "release_version": "v2",
@@ -128,7 +97,8 @@
         "access_hours": "24/7",
         "policy_version": "p2",
         "eligibility": "Tesla",
-        "stalls": 8
+        "stalls": 8,
+        "parking_hint": "Zone C"
       },
       "surfaces": {
         "app": {
@@ -138,10 +108,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
-          "observed_at": "2026-12-24T02:49:00+00:00",
+          "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "vehicle": {
           "site_id": "DEMO-001",
@@ -150,10 +122,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "web": {
           "site_id": "DEMO-001",
@@ -162,18 +136,256 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         }
       },
-      "action": "최신 앱 상태 수집 후 재검증",
+      "action": "개통 가능 · Warning 담당자 배정 후 48시간 내 보완",
+      "decision": "READY + WARNING",
+      "flags": [
+        {
+          "code": "OPTIONAL_WAYFINDING_GAP",
+          "channel": "web"
+        }
+      ],
+      "tickets": [
+        {
+          "id": "DEMO-001/web/OPTIONAL_WAYFINDING_GAP",
+          "severity": "WARNING",
+          "owner": "Web Operations",
+          "channel": "web",
+          "code": "OPTIONAL_WAYFINDING_GAP",
+          "expected": "Zone C",
+          "observed": "",
+          "action": "동등한 진입 경로 확인 완료 · 보조 안내 보완 및 재검증",
+          "due": "개통 후 48시간 이내"
+        }
+      ]
+    },
+    {
+      "id": "unverified",
+      "label": "대체 진입 경로 미확인 · HOLD",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": true,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8,
+        "parking_hint": "Zone C"
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "parking_hint": "Zone C",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8,
+          "access_detail_equivalent": true
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "parking_hint": "Zone C",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8,
+          "access_detail_equivalent": true
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "parking_hint": "",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8,
+          "access_detail_equivalent": false
+        }
+      },
+      "action": "개통 보류 · Blocker 해결 후 재검증",
+      "decision": "HOLD",
+      "flags": [
+        {
+          "code": "OPTIONAL_WAYFINDING_GAP",
+          "channel": "web"
+        }
+      ],
+      "tickets": [
+        {
+          "id": "DEMO-001/web/OPTIONAL_WAYFINDING_GAP",
+          "severity": "BLOCKER",
+          "owner": "Web Operations",
+          "channel": "web",
+          "code": "OPTIONAL_WAYFINDING_GAP",
+          "expected": "Zone C",
+          "observed": "",
+          "action": "대체 진입 경로의 실제 이용 가능 여부 확인",
+          "due": "개통 승인 전"
+        }
+      ]
+    },
+    {
+      "id": "ready",
+      "label": "모든 검증 조건 충족 · READY",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": true,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8,
+        "parking_hint": "Zone C"
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "parking_hint": "Zone C",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8,
+          "access_detail_equivalent": true
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "parking_hint": "Zone C",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8,
+          "access_detail_equivalent": true
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "parking_hint": "Zone C",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8,
+          "access_detail_equivalent": true
+        }
+      },
+      "action": "검증 통과 · 실시간 가용 수는 채널별 관측 시점에 따라 달라질 수 있음",
+      "decision": "READY",
+      "flags": [],
+      "tickets": []
+    },
+    {
+      "id": "stale",
+      "label": "앱 최신 관측값 기한 초과",
+      "master": {
+        "site_id": "DEMO-001",
+        "release_version": "v2",
+        "physical_ready": true,
+        "entrance": "Gate A / B2",
+        "access_hours": "24/7",
+        "policy_version": "p2",
+        "eligibility": "Tesla",
+        "stalls": 8,
+        "parking_hint": "Zone C"
+      },
+      "surfaces": {
+        "app": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "parking_hint": "Zone C",
+          "published": true,
+          "observed_at": "2026-12-24T02:49:00+00:00",
+          "available": 4,
+          "total": 8,
+          "access_detail_equivalent": true
+        },
+        "vehicle": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "parking_hint": "Zone C",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8,
+          "access_detail_equivalent": true
+        },
+        "web": {
+          "site_id": "DEMO-001",
+          "release_version": "v2",
+          "entrance": "Gate A / B2",
+          "access_hours": "24/7",
+          "policy_version": "p2",
+          "eligibility": "Tesla",
+          "parking_hint": "Zone C",
+          "published": true,
+          "observed_at": "2026-12-24T03:00:00+00:00",
+          "available": 4,
+          "total": 8,
+          "access_detail_equivalent": true
+        }
+      },
+      "action": "개통 보류 · Blocker 해결 후 재검증",
       "decision": "HOLD",
       "flags": [
         {
           "code": "STALE_OR_FUTURE",
           "channel": "app"
+        }
+      ],
+      "tickets": [
+        {
+          "id": "DEMO-001/app/STALE_OR_FUTURE",
+          "severity": "BLOCKER",
+          "owner": "App Operations",
+          "channel": "app",
+          "code": "STALE_OR_FUTURE",
+          "expected": "0–10 min",
+          "observed": "11 min",
+          "action": "채널별 최신 관측값 확보 후 필수 정보 재검증",
+          "due": "개통 승인 전"
         }
       ]
     },
@@ -188,7 +400,8 @@
         "access_hours": "24/7",
         "policy_version": "p2",
         "eligibility": "Tesla",
-        "stalls": 8
+        "stalls": 8,
+        "parking_hint": "Zone C"
       },
       "surfaces": {
         "app": {
@@ -198,10 +411,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "vehicle": {
           "site_id": "DEMO-001",
@@ -210,10 +425,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "web": {
           "site_id": "DEMO-001",
@@ -222,24 +439,39 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         }
       },
-      "action": "현장 승인 담당자 확인",
+      "action": "개통 보류 · Blocker 해결 후 재검증",
       "decision": "HOLD",
       "flags": [
         {
           "code": "PHYSICAL_NOT_READY",
           "channel": "master"
         }
+      ],
+      "tickets": [
+        {
+          "id": "DEMO-001/master/PHYSICAL_NOT_READY",
+          "severity": "BLOCKER",
+          "owner": "Deployment / Field Operations",
+          "channel": "master",
+          "code": "PHYSICAL_NOT_READY",
+          "expected": true,
+          "observed": false,
+          "action": "현장 승인 및 시험 충전 결과 확인",
+          "due": "개통 승인 전"
+        }
       ]
     },
     {
       "id": "availability",
-      "label": "차량과 앱의 이용 가능 수가 다름",
+      "label": "차량과 앱의 실시간 가용 수 차이",
       "master": {
         "site_id": "DEMO-001",
         "release_version": "v2",
@@ -248,7 +480,8 @@
         "access_hours": "24/7",
         "policy_version": "p2",
         "eligibility": "Tesla",
-        "stalls": 8
+        "stalls": 8,
+        "parking_hint": "Zone C"
       },
       "surfaces": {
         "app": {
@@ -258,10 +491,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "vehicle": {
           "site_id": "DEMO-001",
@@ -270,10 +505,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 2,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "web": {
           "site_id": "DEMO-001",
@@ -282,19 +519,22 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         }
       },
-      "action": "시점에 따라 변하는 이용 가능 수는 차이만으로 오류 판정하지 않음",
+      "action": "검증 통과 · 실시간 가용 수는 채널별 관측 시점에 따라 달라질 수 있음",
       "decision": "READY",
-      "flags": []
+      "flags": [],
+      "tickets": []
     },
     {
       "id": "entrance",
-      "label": "웹 진입 안내 누락",
+      "label": "필수 진입 안내 누락",
       "master": {
         "site_id": "DEMO-001",
         "release_version": "v2",
@@ -303,7 +543,8 @@
         "access_hours": "24/7",
         "policy_version": "p2",
         "eligibility": "Tesla",
-        "stalls": 8
+        "stalls": 8,
+        "parking_hint": "Zone C"
       },
       "surfaces": {
         "app": {
@@ -313,10 +554,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "vehicle": {
           "site_id": "DEMO-001",
@@ -325,10 +568,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "web": {
           "site_id": "DEMO-001",
@@ -337,24 +582,39 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         }
       },
-      "action": "웹 진입 안내 복구 후 재검증",
+      "action": "개통 보류 · Blocker 해결 후 재검증",
       "decision": "HOLD",
       "flags": [
         {
           "code": "FIELD_MISMATCH:entrance",
           "channel": "web"
         }
+      ],
+      "tickets": [
+        {
+          "id": "DEMO-001/web/FIELD_MISMATCH:entrance",
+          "severity": "BLOCKER",
+          "owner": "Web Operations",
+          "channel": "web",
+          "code": "FIELD_MISMATCH:entrance",
+          "expected": "Gate A / B2",
+          "observed": "",
+          "action": "승인된 기준 정보 반영 후 재검증",
+          "due": "개통 승인 전"
+        }
       ]
     },
     {
       "id": "capacity",
-      "label": "앱의 이용 가능 수가 전체 충전면 수를 초과",
+      "label": "가용 수가 전체 충전면 수 초과",
       "master": {
         "site_id": "DEMO-001",
         "release_version": "v2",
@@ -363,7 +623,8 @@
         "access_hours": "24/7",
         "policy_version": "p2",
         "eligibility": "Tesla",
-        "stalls": 8
+        "stalls": 8,
+        "parking_hint": "Zone C"
       },
       "surfaces": {
         "app": {
@@ -373,10 +634,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 9,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "vehicle": {
           "site_id": "DEMO-001",
@@ -385,10 +648,12 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         },
         "web": {
           "site_id": "DEMO-001",
@@ -397,18 +662,33 @@
           "access_hours": "24/7",
           "policy_version": "p2",
           "eligibility": "Tesla",
+          "parking_hint": "Zone C",
           "published": true,
           "observed_at": "2026-12-24T03:00:00+00:00",
           "available": 4,
-          "total": 8
+          "total": 8,
+          "access_detail_equivalent": true
         }
       },
-      "action": "용량 집계 로직 및 원천 데이터 확인",
+      "action": "개통 보류 · Blocker 해결 후 재검증",
       "decision": "HOLD",
       "flags": [
         {
           "code": "INVALID_CAPACITY",
           "channel": "app"
+        }
+      ],
+      "tickets": [
+        {
+          "id": "DEMO-001/app/INVALID_CAPACITY",
+          "severity": "BLOCKER",
+          "owner": "App Operations",
+          "channel": "app",
+          "code": "INVALID_CAPACITY",
+          "expected": null,
+          "observed": null,
+          "action": "원천 데이터 및 게시 상태 확인 후 동일 규칙으로 재검증",
+          "due": "개통 승인 전"
         }
       ]
     }

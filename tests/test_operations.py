@@ -51,6 +51,40 @@ class TestOperations(unittest.TestCase):
     def test_invalid_master_stalls(self):
         self.master["stalls"]=0
         self.assertIn({"code":"INVALID_MASTER_CAPACITY","channel":"master"},self.check()["flags"])
+    def test_blocker_ticket_routes_policy(self):
+        self.surfaces["vehicle"]["policy_version"]="p1"
+        result=self.check()
+        self.assertEqual(result["decision"], "HOLD")
+        ticket=result["tickets"][0]
+        self.assertEqual((ticket["severity"],ticket["owner"],ticket["expected"],ticket["observed"]),
+                         ("BLOCKER","Vehicle UI","p2","p1"))
+    def test_verified_optional_detail_is_warning(self):
+        self.master["parking_hint"]="Zone C"
+        for surface in self.surfaces.values():
+            surface["parking_hint"]="Zone C"
+        self.surfaces["web"].update(parking_hint="",access_detail_equivalent=True)
+        result=self.check()
+        self.assertEqual(result["decision"], "READY + WARNING")
+        self.assertEqual(result["tickets"][0]["due"],"개통 후 48시간 이내")
+    def test_unverified_optional_detail_is_blocker(self):
+        self.master["parking_hint"]="Zone C"
+        for surface in self.surfaces.values():
+            surface["parking_hint"]="Zone C"
+        self.surfaces["web"]["parking_hint"]=""
+        self.assertEqual(self.check()["decision"], "HOLD")
+    def test_blocker_overrides_warning(self):
+        self.master["parking_hint"]="Zone C"
+        for surface in self.surfaces.values():
+            surface["parking_hint"]="Zone C"
+        self.surfaces["web"].update(parking_hint="",access_detail_equivalent=True)
+        self.surfaces["app"]["policy_version"]="p1"
+        self.assertEqual(self.check()["decision"], "HOLD")
+    def test_freshness_differs_by_channel(self):
+        self.surfaces["vehicle"]["observed_at"]=(self.now-timedelta(minutes=20)).isoformat()
+        self.surfaces["web"]["observed_at"]=(self.now-timedelta(minutes=40)).isoformat()
+        self.assertEqual(self.check()["decision"], "READY")
+        self.surfaces["vehicle"]["observed_at"]=(self.now-timedelta(minutes=31)).isoformat()
+        self.assertEqual(self.check()["decision"], "HOLD")
     def test_classification(self):
         cases=json.loads(Path("data/customer_cases.json").read_text())
         r=summarize(cases)

@@ -5,7 +5,7 @@ from copy import deepcopy
 from math import cos, radians
 from html import escape
 import json
-from operations import validate_release
+from operations import FRESHNESS_MINUTES, validate_release
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -15,27 +15,32 @@ def read(name):
 def scenarios():
     now = datetime(2026,12,24,3,0,tzinfo=timezone.utc)
     master = dict(site_id="DEMO-001",release_version="v2",physical_ready=True,
-                  entrance="Gate A / B2",access_hours="24/7",policy_version="p2",eligibility="Tesla",stalls=8)
+                  entrance="Gate A / B2",access_hours="24/7",policy_version="p2",eligibility="Tesla",stalls=8,parking_hint="Zone C")
     shared = {k:v for k,v in master.items() if k not in ("physical_ready","stalls")}
-    shared.update(published=True,observed_at=now.isoformat(),available=4,total=8)
+    shared.update(published=True,observed_at=now.isoformat(),available=4,total=8,access_detail_equivalent=True)
     surfaces = {ch:dict(shared) for ch in ("app","vehicle","web")}
     specs = [
-        ("ready","모든 검증 조건 충족",None,None,None,"모든 채널의 게시 정보 확인 완료"),
-        ("policy","차량에 이전 정책이 표시됨","vehicle","policy_version","p1","차량 정책 최신본 게시 후 재검증"),
-        ("stale","앱 정보 갱신 후 11분 경과","app","observed_at",(now-timedelta(minutes=11)).isoformat(),"최신 앱 상태 수집 후 재검증"),
-        ("physical","현장 승인 미완료","master","physical_ready",False,"현장 승인 담당자 확인"),
-        ("availability","차량과 앱의 이용 가능 수가 다름","vehicle","available",2,"시점에 따라 변하는 이용 가능 수는 차이만으로 오류 판정하지 않음"),
-        ("entrance","웹 진입 안내 누락","web","entrance","","웹 진입 안내 복구 후 재검증"),
-        ("capacity","앱의 이용 가능 수가 전체 충전면 수를 초과","app","available",9,"용량 집계 로직 및 원천 데이터 확인"),
+        ("policy","차량 정책 버전 불일치 · HOLD",{"vehicle":{"policy_version":"p1"}}),
+        ("warning","보조 주차 안내 누락 · WARNING",{"web":{"parking_hint":""}}),
+        ("unverified","대체 진입 경로 미확인 · HOLD",{"web":{"parking_hint":"","access_detail_equivalent":False}}),
+        ("ready","모든 검증 조건 충족 · READY",{}),
+        ("stale","앱 최신 관측값 기한 초과",{"app":{"observed_at":(now-timedelta(minutes=11)).isoformat()}}),
+        ("physical","현장 승인 미완료",{"master":{"physical_ready":False}}),
+        ("availability","차량과 앱의 실시간 가용 수 차이",{"vehicle":{"available":2}}),
+        ("entrance","필수 진입 안내 누락",{"web":{"entrance":""}}),
+        ("capacity","가용 수가 전체 충전면 수 초과",{"app":{"available":9}}),
     ]
     out=[]
-    for key,label,channel,field,value,action in specs:
+    for key,label,changes in specs:
         m,s=deepcopy(master),deepcopy(surfaces)
-        if channel:
-            (m if channel=="master" else s[channel])[field]=value
+        for channel,changeset in changes.items():
+            (m if channel=="master" else s[channel]).update(changeset)
         result=validate_release(m,s,now)
+        action = ("개통 보류 · Blocker 해결 후 재검증" if result["decision"]=="HOLD"
+                  else "개통 가능 · Warning 담당자 배정 후 48시간 내 보완" if result["tickets"]
+                  else "검증 통과 · 실시간 가용 수는 채널별 관측 시점에 따라 달라질 수 있음")
         out.append(dict(id=key,label=label,master=m,surfaces=s,action=action,**result))
-    return {"as_of":now.isoformat(),"freshness_minutes":10,"scenarios":out}
+    return {"as_of":now.isoformat(),"freshness_minutes":FRESHNESS_MINUTES,"scenarios":out}
 
 def spatial_svg(points, geo):
     """A local geographic map with direct labels; point positions are unchanged."""
