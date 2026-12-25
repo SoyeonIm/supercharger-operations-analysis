@@ -32,5 +32,245 @@
   "paired_sites": 11,
   "capacity_matches": 11,
   "wayfinding_differences": 6,
-  "customer_reports": 13
+  "customer_reports": 13,
+  "pair_comparison": [
+    {
+      "site_id": "31754",
+      "name": "서울 종각 - 센트로폴리스",
+      "capacity_match": true,
+      "wayfinding_difference": true,
+      "ko_access": {
+        "floor": [
+          "B6F"
+        ],
+        "zone": [
+          "C13"
+        ],
+        "gate": [],
+        "parking": [],
+        "ramp_note": true
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "31782",
+      "name": "성남 분당 - 한국잡월드",
+      "capacity_match": true,
+      "wayfinding_difference": true,
+      "ko_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [
+          "2"
+        ],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "32964",
+      "name": "화성 동탄 - 그란비아스타",
+      "capacity_match": true,
+      "wayfinding_difference": true,
+      "ko_access": {
+        "floor": [
+          "B2F"
+        ],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "seoulgangseosupercharger",
+      "name": "서울 김포공항 - 롯데몰",
+      "capacity_match": true,
+      "wayfinding_difference": true,
+      "ko_access": {
+        "floor": [
+          "P1F"
+        ],
+        "zone": [
+          "A15"
+        ],
+        "gate": [
+          "1"
+        ],
+        "parking": [],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "seouljamsilsupercharger",
+      "name": "서울 잠실 - 롯데월드타워",
+      "capacity_match": true,
+      "wayfinding_difference": true,
+      "ko_access": {
+        "floor": [
+          "B3F"
+        ],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "seoulsongpaolympicparksupercharger",
+      "name": "서울 잠실 - 롯데월드",
+      "capacity_match": true,
+      "wayfinding_difference": true,
+      "ko_access": {
+        "floor": [
+          "B3F"
+        ],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "450961",
+      "name": "경기 가평 - 가평휴게소(춘천방향)",
+      "capacity_match": true,
+      "wayfinding_difference": false,
+      "ko_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "462966",
+      "name": "시흥 - 수도권제1순환고속도로",
+      "capacity_match": true,
+      "wayfinding_difference": false,
+      "ko_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "463019",
+      "name": "이천 - 덕평자연휴게소(강릉방향)",
+      "capacity_match": true,
+      "wayfinding_difference": false,
+      "ko_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "487273",
+      "name": "서울 - 마곡",
+      "capacity_match": true,
+      "wayfinding_difference": false,
+      "ko_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    },
+    {
+      "site_id": "daegususeongsupercharger",
+      "name": "대구 수성",
+      "capacity_match": true,
+      "wayfinding_difference": false,
+      "ko_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      },
+      "en_access": {
+        "floor": [],
+        "zone": [],
+        "gate": [],
+        "parking": [],
+        "ramp_note": false
+      }
+    }
+  ]
 }

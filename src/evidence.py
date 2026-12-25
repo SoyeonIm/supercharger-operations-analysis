@@ -77,6 +77,16 @@ def build_evidence(data, customer_cases):
         "capacity_matches": result["capacity_matches"],
         "wayfinding_differences": sum(p["wayfinding_difference"] for p in pairs),
         "customer_reports": len(customer_cases),
+        "pair_comparison": [
+            {
+                "site_id": p["site_id"], "name": p["ko_name"],
+                "capacity_match": bool(p["capacity_match"]),
+                "wayfinding_difference": bool(p["wayfinding_difference"]),
+                "ko_access": json.loads(p["ko_access"]),
+                "en_access": json.loads(p["en_access"]),
+            }
+            for p in sorted(pairs, key=lambda p: (-p["wayfinding_difference"], p["site_id"]))
+        ],
     }
     def urls(records, key="source_url"):
         return " | ".join(sorted({r[key] for r in records}))

@@ -37,7 +37,7 @@ def spatial_svg(points, geo):
         label,dx,dy,anchor=labels[p["marker"]]
         # Exact POIs are small red dots. The two Jamsil labels have leader lines, not shifted coordinates.
         lx,ly=x+dx,y+dy
-        parts.append(f'<g><title>{escape(p["label"])} · {p["lat"]}, {p["lon"]}</title><circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="#b6293e" stroke="white" stroke-width="2"/>')
+        parts.append(f'<g class="map-site" data-site="{escape(p["site_id"])}"><title>{escape(p["label"])} · {p["lat"]}, {p["lon"]}</title><circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="#b6293e" stroke="white" stroke-width="2" class="pin-core"/>')
         ex=lx+(-5 if anchor=="start" else 5 if anchor=="end" else 0)
         parts.append(f'<path d="M{x:.1f} {y:.1f} L{ex:.1f} {ly-4:.1f}" stroke="#9b4856" stroke-width="1.4" fill="none"/><text x="{lx:.1f}" y="{ly:.1f}" font-size="14" font-weight="700" fill="#24363e" stroke="#fff" stroke-width="4" paint-order="stroke" text-anchor="{anchor}">{p["marker"]}. {escape(label)}</text></g>')
     km10=scale*10/111.2

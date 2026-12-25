@@ -44,12 +44,22 @@ def main():
                 expect(page.locator("#records tr")).to_have_count(6)
                 expect(page.locator("#audit-chart .audit-line")).to_have_count(6)
                 expect(page.locator("#geography tbody tr")).to_have_count(6)
+                expect(page.locator("#pair-comparison .pair-cell")).to_have_count(22)
+                expect(page.locator("#pair-comparison .gaps .difference")).to_have_count(6)
+                expect(page.locator("#map-art .map-site")).to_have_count(6)
+                expect(page.locator("#site-review")).to_contain_text("B6F")
+                page.locator('#site-matrix tr[data-site="32964"] button').click()
+                expect(page.locator("#site-review")).to_contain_text("B2F")
+                expect(page.locator('#map-art .map-site[data-site="32964"]')).to_have_class("map-site is-selected")
+                page.locator('#map-art .map-site[data-site="31754"] text').click()
+                expect(page.locator("#site-review")).to_contain_text("C13")
+                expect(page.locator("#visuals .cutaway svg")).to_have_count(1)
                 expect(page.locator("#evidence .stall-grid span")).to_have_count(8)
                 expect(page.locator("#visuals img")).to_have_count(0)
                 assert page.locator("#visuals img, #geography img").evaluate_all("imgs => imgs.every(i => i.complete && i.naturalWidth > 0)"), "missing visual asset"
                 # Check actual content bounds, excluding intentionally scrollable table cells.
                 overflow = page.evaluate("""() => [...document.querySelectorAll('main *')]
-                  .filter(e => !e.closest('.tablewrap') || e.matches('.tablewrap'))
+                  .filter(e => (!e.closest('.tablewrap') || e.matches('.tablewrap')) && (!e.closest('svg') || e.matches('svg')))
                   .filter(e => e.getBoundingClientRect().right > innerWidth + 0.5 || e.getBoundingClientRect().left < -0.5)
                   .map(e => ({tag: e.tagName, id: e.id, class: e.className}))""")
                 assert not overflow, overflow

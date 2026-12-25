@@ -38,6 +38,15 @@ class TestEvidence(unittest.TestCase):
         self.assertEqual((receipts["PAIR_ACCESS"]["numerator"],receipts["PAIR_ACCESS"]["denominator"]),(6,11))
         self.assertTrue(all(r["source_urls"] and r["record_locator"] and r["scope_limit"] and r["calculation"] for r in self.receipts))
 
+    def test_visual_comparison_matches_source(self):
+        visual=self.summary["pair_comparison"]
+        self.assertEqual(len(visual),11)
+        self.assertEqual(sum(p["capacity_match"] for p in visual),11)
+        self.assertEqual(sum(p["wayfinding_difference"] for p in visual),6)
+        site=next(p for p in visual if p["site_id"]=="31754")
+        self.assertEqual(site["ko_access"]["floor"],["B6F"])
+        self.assertEqual(site["en_access"]["floor"],[])
+
     def test_changed_observation_recomputes(self):
         data=deepcopy(self.data)
         row=next(r for r in data["directory"] if r["locale"]=="en")
