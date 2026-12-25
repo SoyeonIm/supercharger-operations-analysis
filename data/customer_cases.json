@@ -84,7 +84,7 @@
     "date": "2024-12-29",
     "category": "SESSION",
     "observation": "일부 충전면에서 충전을 시작하기 어려웠다는 후기.",
-    "hypothesis": "세션 로그에서 전력 공급·차량 통신·인증 등 실패 지점을 구분.",
+    "hypothesis": "충전 시작 시점의 오류 기록과 실제 이용 결과 확인.",
     "control": "SESSION_DIAGNOSTICS",
     "source": "https://www.elecvery.com/ko/map/place/103514AA7E4229E23219CF2477BF94E7431A8E4C4B08C6CDB26504F60CB5FBA7?placePath=%2Freview"
   },
@@ -95,7 +95,7 @@
     "date": "2024-02-05",
     "category": "SYNC",
     "observation": "차량 소프트웨어 업데이트 후 차량 지도에서 슈퍼차저가 사라졌지만 앱에서는 확인할 수 있었다는 제보.",
-    "hypothesis": "채널별 배포 버전과 캐시 및 차량 소프트웨어 호환성 확인.",
+    "hypothesis": "같은 시점에 차량 지도와 앱의 표시 내용을 비교.",
     "control": "CHANNEL_SYNC",
     "source": "https://www.reddit.com/r/TeslaLounge/comments/1ajsqf4"
   },
@@ -139,7 +139,7 @@
     "date": "2026-12-23",
     "category": "SESSION",
     "observation": "현대차 앱에서 Plug & Charge 관련 일시적 장애 안내를 받았다는 제보.",
-    "hypothesis": "차량 제조사의 인증 과정과 충전 네트워크의 세션 시작 로그 확인.",
+    "hypothesis": "충전 시작 실패 여부와 관련 안내 확인.",
     "control": "SESSION_DIAGNOSTICS",
     "source": "https://www.reddit.com/r/Ioniq5/comments/1yrjefm/supercharger_issue_with_plug_and_charger_now/"
   }

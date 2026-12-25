@@ -8,36 +8,31 @@
     {
       "id": "ACCESS_METADATA",
       "label": "진입 정보",
-      "owner": "Deployment",
       "check": "입구 좌표·층·구역·게이트 검토",
       "count": 5
     },
     {
       "id": "POLICY_VERSION",
       "label": "주차·요금 조건",
-      "owner": "Site host / Pricing",
-      "check": "정책 시행일·단위·할인 조건 대사",
+      "check": "주차 조건과 이용 안내 비교",
       "count": 2
     },
     {
       "id": "PHYSICAL_ACCESS",
       "label": "현장 점유",
-      "owner": "Site host / Operations",
-      "check": "물리적 점유와 장비 가용 상태 분리",
+      "check": "실제 충전면 접근 여부와 장비 상태 구분",
       "count": 1
     },
     {
       "id": "SESSION_DIAGNOSTICS",
       "label": "충전 세션",
-      "owner": "Charging service / Integration",
-      "check": "충전 시작 결과·오류 유형 분류",
+      "check": "충전 시작 실패 여부와 관련 기록 확인",
       "count": 2
     },
     {
       "id": "CHANNEL_SYNC",
-      "label": "채널 동기화",
-      "owner": "Tools & Analytics / Vehicle UI",
-      "check": "동일 기준시점·버전 검증",
+      "label": "채널 정보 차이",
+      "check": "같은 시점의 앱·지도 표시 확인",
       "count": 3
     }
   ],
@@ -127,7 +122,7 @@
       "date": "2024-12-29",
       "category": "SESSION",
       "observation": "일부 충전면에서 충전을 시작하기 어려웠다는 후기.",
-      "hypothesis": "세션 로그에서 전력 공급·차량 통신·인증 등 실패 지점을 구분.",
+      "hypothesis": "충전 시작 시점의 오류 기록과 실제 이용 결과 확인.",
       "control": "SESSION_DIAGNOSTICS",
       "source": "https://www.elecvery.com/ko/map/place/103514AA7E4229E23219CF2477BF94E7431A8E4C4B08C6CDB26504F60CB5FBA7?placePath=%2Freview"
     },
@@ -138,7 +133,7 @@
       "date": "2024-02-05",
       "category": "SYNC",
       "observation": "차량 소프트웨어 업데이트 후 차량 지도에서 슈퍼차저가 사라졌지만 앱에서는 확인할 수 있었다는 제보.",
-      "hypothesis": "채널별 배포 버전과 캐시 및 차량 소프트웨어 호환성 확인.",
+      "hypothesis": "같은 시점에 차량 지도와 앱의 표시 내용을 비교.",
       "control": "CHANNEL_SYNC",
       "source": "https://www.reddit.com/r/TeslaLounge/comments/1ajsqf4"
     },
@@ -182,7 +177,7 @@
       "date": "2026-12-23",
       "category": "SESSION",
       "observation": "현대차 앱에서 Plug & Charge 관련 일시적 장애 안내를 받았다는 제보.",
-      "hypothesis": "차량 제조사의 인증 과정과 충전 네트워크의 세션 시작 로그 확인.",
+      "hypothesis": "충전 시작 실패 여부와 관련 안내 확인.",
       "control": "SESSION_DIAGNOSTICS",
       "source": "https://www.reddit.com/r/Ioniq5/comments/1yrjefm/supercharger_issue_with_plug_and_charger_now/"
     }

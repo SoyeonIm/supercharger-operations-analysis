@@ -1,46 +1,13 @@
-"""Generate reproducible spatial evidence and illustrative release-gate cases."""
-from datetime import datetime, timedelta, timezone
+"""Generate reproducible spatial evidence."""
 from pathlib import Path
-from copy import deepcopy
 from math import cos, radians
 from html import escape
 import json
-from operations import FRESHNESS_MINUTES, validate_release
 
 ROOT = Path(__file__).resolve().parents[1]
 
 def read(name):
     return json.loads((ROOT / name).read_text())
-
-def scenarios():
-    now = datetime(2026,12,24,3,0,tzinfo=timezone.utc)
-    master = dict(site_id="DEMO-001",release_version="v2",physical_ready=True,
-                  entrance="Gate A / B2",access_hours="24/7",policy_version="p2",eligibility="Tesla",stalls=8,parking_hint="Zone C")
-    shared = {k:v for k,v in master.items() if k not in ("physical_ready","stalls")}
-    shared.update(published=True,observed_at=now.isoformat(),available=4,total=8,access_detail_equivalent=True)
-    surfaces = {ch:dict(shared) for ch in ("app","vehicle","web")}
-    specs = [
-        ("policy","차량 정책 버전 불일치 · HOLD",{"vehicle":{"policy_version":"p1"}}),
-        ("warning","보조 주차 안내 누락 · WARNING",{"web":{"parking_hint":""}}),
-        ("unverified","대체 진입 경로 미확인 · HOLD",{"web":{"parking_hint":"","access_detail_equivalent":False}}),
-        ("ready","모든 검증 조건 충족 · READY",{}),
-        ("stale","앱 최신 관측값 기한 초과",{"app":{"observed_at":(now-timedelta(minutes=11)).isoformat()}}),
-        ("physical","현장 승인 미완료",{"master":{"physical_ready":False}}),
-        ("availability","차량과 앱의 실시간 가용 수 차이",{"vehicle":{"available":2}}),
-        ("entrance","필수 진입 안내 누락",{"web":{"entrance":""}}),
-        ("capacity","가용 수가 전체 충전면 수 초과",{"app":{"available":9}}),
-    ]
-    out=[]
-    for key,label,changes in specs:
-        m,s=deepcopy(master),deepcopy(surfaces)
-        for channel,changeset in changes.items():
-            (m if channel=="master" else s[channel]).update(changeset)
-        result=validate_release(m,s,now)
-        action = ("개통 보류 · Blocker 해결 후 재검증" if result["decision"]=="HOLD"
-                  else "개통 가능 · Warning 담당자 배정 후 48시간 내 보완" if result["tickets"]
-                  else "검증 통과 · 실시간 가용 수는 채널별 관측 시점에 따라 달라질 수 있음")
-        out.append(dict(id=key,label=label,master=m,surfaces=s,action=action,**result))
-    return {"as_of":now.isoformat(),"freshness_minutes":FRESHNESS_MINUTES,"scenarios":out}
 
 def spatial_svg(points, geo):
     """A local geographic map with direct labels; point positions are unchanged."""
@@ -81,7 +48,6 @@ def main():
     points=read("data/site_coordinates.json")
     summary=read("output/summary.json")
     assert set(p["site_id"] for p in points)==set(x["record"] for x in summary["exceptions"] if x["rule"]=="ACCESS_DETAIL_GAP")
-    (ROOT/"output/release_scenarios.json").write_text(json.dumps(scenarios(),ensure_ascii=False,indent=2)+"\n")
     (ROOT/"output/access_map.svg").write_text(spatial_svg(points,read("data/kor-adm1.geojson"))+"\n")
 
 if __name__=="__main__": main()
