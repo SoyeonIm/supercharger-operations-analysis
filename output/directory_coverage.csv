@@ -1,0 +1,373 @@
+﻿locale,list_position,name,floor,zone,gate,parking,ramp_note,has_wayfinding_field,restricted_hours,paired_detail_review,review_queue,observed_date,source_url
+ko,1,서울 - 마곡,[],[],[],[],false,0,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,2,이천 - 덕평자연휴게소(강릉방향),[],[],[],[],false,0,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,3,대한민국 고양시 - 수원문산고속도로(서울 방향),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,4,중앙역 환승 주차장,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,5,성남 분당 - 라포르테블랑,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,6,부산 하단 - 아트몰링,"[""B5F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,7,"천안 - 모다아울렛(지하 3층, C9구역)","[""B3F""]","[""C9""]",[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,8,공주 - 이인휴게소,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,9,공주 - 탄천휴게소,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,10,대전 유성 - DCC,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,11,대전 - 모다아울렛,"[""RF""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,12,화성 동탄 - 카페 아스타나,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,13,서울 서초 - 에피소드서초,"[""B5F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,14,서울 강동 - DM스퀘어,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,15,경기 가평 - 가평휴게소(춘천방향),[],[],[],[],false,0,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,16,김해 - 진영복합휴게소,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,17,서울 고척 - 아이파크몰,"[""B1F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,18,대한민국 고양시 - 수원문산고속도로(문산 방향),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,19,구미 형곡,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,20,광주 - 유스퀘어,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,21,경주 - 광광휴게소,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,22,이천 - 테르메덴,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,23,이천 - 덕평자연휴게소(인천방향),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,24,제주 - 제주스토어,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,25,공주 - 정안알밤휴게소(천안방향),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,26,공주 - 정안알밤휴게소(순천방향),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,27,서울 중랑 - 이노시티,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,28,김해 - 롯데프리미엄 아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,29,"서울 상암 (주차비 있음, 9층 28구역)","[""9F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,30,하남 미사,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,31,오산 - 모다아울렛 (신관 지상주차장),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,32,파주 - 출판단지 휴게소,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,33,평창 - 평창휴게소(인천방향),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,34,진주 - 모다아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,35,시흥 - 수도권제1순환고속도로,[],[],[],[],false,0,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,36,시흥 - 수도권제1순환고속도로 106,[],[],[],"[""3""]",false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,37,Suwon-AK Plaza,"[""4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,38,청주 강서 (주차비 있음),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,39,당진 행담도 - 모다아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,40,음성 금왕,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,41,양양 - 물치항,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,42,원주 - AK플라자,"[""B5F""]",[],[],[],false,1,"[""08:00~23:00""]",0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,43,광명 - 광명역 (지상 3층),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,44,인천 서구 - 모다아울렛,"[""4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,45,인천 영종 - 그랜드하얏트 East,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,46,평택 - AK플라자,"[""4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,47,"서울 성수 - 팩토리얼 성수 (주차비 있음, 지하2층)","[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,48,서울 강남 - 건설회관,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,49,태백 - 365 Safe Town (제2주차장),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,50,속초 엑스포 공영 주차장,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,51,영월,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,52,용인 양지,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,53,성남 분당 - 한국잡월드,[],[],[],"[""2""]",false,1,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,54,통영,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,55,울산 - 모다아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,56,여주 - 썬밸리호텔,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,57,서울 대치 - KT&G,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,58,강릉 - 세인트존스호텔,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,59,강릉 - 테라로사,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,60,강릉 - 라카이 샌드파인,"[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,61,인천 강화 - 씨사이드리조트,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,62,경기 광주 - 9Block,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,63,경주 - 신라명가,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,64,경주 - 라한셀렉트,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,65,고성 - 오션투유리조트,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,66,고양 도내동,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,67,고양 일산 - 소노캄,"[""B3F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,68,고양 행주,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,69,수원 광교 - 법조타운,"[""3F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,70,수원 광교 - 롯데아울렛,"[""B4F""]","[""A3""]",[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,71,광명 - AK플라자,"[""B5F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,72,광양 - LF스퀘어,"[""2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,73,"광주 첨단 (주차비 있음, 옥상층)","[""RF""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,74,광주 - 홀리데이인,"[""B1F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,75,군산,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,76,"군포 - AK플라자 (지하2층, 14구역)","[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,77,김포 구래,"[""B1F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,78,김해 주촌,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,79,남양주 화도 - 디스플레인,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,80,논산,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,81,당진,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,82,평창 대관령,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,83,대구 북구 - EXCO,"[""B1F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,84,대구 수성,[],[],[],[],false,0,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,85,대구 동구 - 이시아폴리스,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,86,대전 서구 - 롯데백화점,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,87,화성 동탄 - 롯데백화점,"[""B4F""]","[""E6""]",[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,88,화성 동탄 - 그란비아스타,"[""B2F""]",[],[],[],false,1,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,89,동해,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,90,김천 - 모다아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,91,구리 - 모다아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,92,충주 - 모다아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,93,목포,"[""B2F""]","[""A15""]",[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,94,인천 미추홀 - 앨리웨이,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,95,부산 남구 - IFC,"[""B3F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,96,부산 동래 - 농심호텔,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,97,부산 해운대 - 롯데백화점,"[""B5F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,98,부산 기장 - 롯데프리미엄아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,99,부산 연제,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,100,부산 해운대 - 파라다이스호텔,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,101,부여 - 롯데프리미엄아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,102,부천 (지하4층 E3),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,103,성남 분당 - AK플라자,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,104,삼척,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,105,상주,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,106,제주 서귀포 - 롯데호텔,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,107,서울 여의도 - CCMM,"[""B6F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,108,서울 강남 - 파르나스,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,109,서울 구로 - G Tower,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,110,서울 금천 - 마리오아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,111,서울 서초 - 쌍용플래티넘,"[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,112,서울 왕십리(5층),"[""5F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,113,서울 강남 - 센터필드,"[""B5F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,114,서울 압구정 - 안다즈,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,115,서울 여의도 - IFC,[],"[""C6""]",[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,116,서울 용산 - 그랜드하얏트,"[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,117,서울 잠실 - 롯데월드타워,"[""B3F""]",[],[],[],false,1,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,118,서울 종각 - 센트로폴리스 (지하6층 C13),"[""B6F""]",[],[],[],true,1,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,119,서울 김포공항 - 롯데몰,"[""P1F""]","[""A15""]","[""1""]",[],false,1,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,120,서울 잠실 - 롯데월드,"[""B3F""]",[],[],[],false,1,[],1,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,121,서울 신림 - 타임스트림,"[""B6F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,122,서울 강남 - 빗썸금융타워,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,123,서울 강북 - 안토,"[""1F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,124,서울 신사,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,125,서울 청량리 (M5F층),"[""M5F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,126,성남 오리,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,127,서울 성수 - D Tower,"[""B5F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,128,"세종 어진 - AK플라자 (지하2층, 14구역)","[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,129,세종 대평,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,130,속초 설악 - 한화리조트 (워터피아주차장),[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,131,속초 - 롯데리조트,"[""B3F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,132,서울 송파 - 소피텔,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,133,수원 영통 - 판타지움,"[""3F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,134,수원 - 롯데몰 (지하2층 K1),"[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,135,서울 수유 - 에피소드 수유,"[""B4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,136,순천,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,137,대전 신탄진,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,138,안동,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,139,안성,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,140,"안양 평촌 (주차비 있음, 7층)","[""7F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,141,양산 - 오슬로파크,"[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,142,양양 - 설해원,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,143,여수 - 히든베이호텔,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,144,여주 - 신세계프리미엄아울렛,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,145,인천 연수 - 더 스탈릿,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,146,인천 송도 - 트리플스트리트,"[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,147,인천 영종 - 하얏트 리젠시 인천 파라다이스 시티,[],"[""D02""]",[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,148,완주,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,149,서울 용산 - 드래곤시티 (지하3층 58구역),"[""B3F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,150,용인 기흥 - 롯데프리미엄아울렛,"[""B3F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,151,용인 포곡,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,152,울진,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,153,원주 - 오크밸리,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,154,음성 대소,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,155,의왕 - 롯데프리미엄아울렛,"[""B1F""]",[],[],[],false,1,"[""09:30~21:30""]",0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,156,의정부 - 우리나라,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,157,인제 - 스피디움,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,158,고양 일산 - 원마운트,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,159,고양 일산 - N2Wash,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,160,임실 - 임실치즈테마파크,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,161,장흥 - 정남진물과학관,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,162,"전주 - 효자몰 (주차비 있음, 지하2층)","[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,163,전주 - 미곡 로스터리,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,164,제천,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,165,진주 - 롯데몰,"[""RF""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,166,진천 - 뤁스퀘어,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,167,창원,"[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,168,천안 - 소노벨,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,169,천안 - 중앙교회,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,170,청도,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,171,인천 청라 - 스퀘어7,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,172,"청주 청원 (지상 2, 3층)","[""2F"", ""3F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,173,춘천 - ENTA 2022,"[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,174,충주 - 홈마트,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,175,성남 판교 - 카카오아지트,"[""B2F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,176,파주 - 뮌스터담,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,177,"성남 판교 - 디테라스 (주차비 있음, 4층 C21)",[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,178,성남 판교 - 테크원,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,179,평창 - 휘닉스파크,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,180,평택 송탄,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,181,포항,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,182,하남 - 스타필드,"[""4F""]",[],[],[],false,1,[],0,1,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,183,하동,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,184,함양,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,185,화성 발안,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+ko,186,인천 연수 - 바다쏭,[],[],[],[],false,0,[],0,0,2026-12-24,https://www.tesla.com/ko_KR/findus/list/superchargers/South%2BKorea
+en,1,"Seoul, South Korea - Gonghang-daero",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,2,"Deokpyeong Rest Area, South Korea - Gangneung",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,3,"Goyang-si, South Korea - SuwonMunsan Expressway(Seoul)",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,4,"Ansan-si, South Korea - Gwangdeok4-ro",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,5,"Seongnam Bundang, South Korea - Laporte Blanc",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,6,"Busan Hadan, South Korea - Artmalling",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,7,"Cheonan, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,8,"Gongju, South Korea - Nonsan Cheonan Expressway(Ein)",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,9,"Gongju, South Korea - Nonsan Cheonan Expressway(Tancheon)",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,10,"Daejeon Yuseong, South Korea - DCC",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,11,"Daejeon Yuseong, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,12,"Hwaseong Dongtan, South Korea - Cafe Astana",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,13,"Seoul Seocho, South Korea - Episode Seocho",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,14,"Seoul Gangdong, South Korea - DM Square",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,15,"Gapyeong, South Korea - Gapyeong Rest Area (Chuncheon)",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,16,"Gimhae Jinyeong, South Korea - Jinyeong Complex Rest Area",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,17,"Seoul Gocheok, South Korea - I Park Mall",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,18,"Goyang-si, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,19,"Gumi Hyeonggok, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,20,"Gwangju, South Korea - U Square",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,21,"Gyeongju, South Korea - Seorabeol-daero",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,22,"Icheon, South Korea - Termeden",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,23,"Deokpyeong Rest Area, South Korea - Incheon",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,24,"Jeju, South Korea - Jeju Store",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,25,"Gongju, South Korea - Nonsan Cheonan Expressway(CheonAn)",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,26,"Gongju, South Korea - Nonsan Cheonan Expressway(Suncheon)",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,27,"Seoul Joongrang, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,28,"Gimhae, South Korea - JangYu-ro",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,29,"Seoul Sangam, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,30,"Hanam Misa, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,31,"Osan, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,32,"Paju-si, South Korea - Jayu-ro",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,33,"Pyeongchang-gun, South Korea - Tapgeori-gil",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,34,"Jinju, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,35,"Siheung, South Korea - Expressway No.100, Ilsan",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,36,"Siheung, South Korea - Expressway No.100, PanGyo",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,37,Suwon-AK Plaza,[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,38,"Cheongju Gangseo, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,39,"Dangjin Haengdamdo, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,40,"Eumseong Geumwang, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,41,"Yangyang, South Korea - Mulchi Port",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,42,"Wonju, South Korea - AK Plaza",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,43,"Gwangmyeong, South Korea - Gwangmyeong Station",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,44,"Incheon Seogu, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,45,"Incheon Yeongjong, South Korea - Grand Hyatt East",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,46,"Pyeongtaek, South Korea - AK Plaza",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,47,"Seoul Seongsu, South Korea - Factorial Seongsu",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,48,"Seoul Gangnam, South Korea - Construction Building",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,49,"Taebaek, South Korea - 365 Safe Town",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,50,"Sokcho-si, South Korea - Joyang-dong",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,51,"Yeongwol, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,52,"Yongin Yangji, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,53,"Seongnam Bundang, South Korea - Korea Job World",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,54,"Tongyeong-si, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,55,"Ulsan, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,56,"Yeoju, South Korea - Sun Valley Hotel",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,57,"Seoul Daechi, South Korea - KT&G",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,58,"Gangneung, South Korea - Saint Johns Hotel",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,59,"Gangneung, South Korea - Terarosa",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,60,"Gangneung, South Korea - Lakai Sandpine",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,61,"Incheon Ganghwa, South Korea - Seaside Resort",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,62,"Gyeonggi Gwangju, South Korea - 9Block",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,63,"Gyeongju, South Korea - Silla Myeongga",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,64,"Gyeongju, South Korea - Lahan Select",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,65,"Goseong, South Korea - Ocean to You Resort",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,66,"Goyang Donaedong, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,67,"Goyang Ilsan, South Korea - Sono Calm",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,68,"Goyang Haengju, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,69,"Suwon Gwanggyo, South Korea - Hadong",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,70,"Suwon Gwanggyo, South Korea - Lotte Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,71,"Gwangmyeong, South Korea - AK Plaza",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,72,"Gwangyang, South Korea - LF Square",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,73,"Gwangju Cheomdan, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,74,"Gwangju, South Korea - Holiday Inn",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,75,"Gunsan, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,76,"Gunpo, South Korea - AK Plaza",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,77,"Gimpo Gurae, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,78,"Gimhae Juchon, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,79,"Namyangju Hwado, South Korea - This Plane",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,80,"Nonsan, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,81,"Dangjin, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,82,"Pyeongchang Daegwallyeong, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,83,"Daegu Bukgu, South Korea - EXCO",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,84,"Daegu Suseong, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,85,"Daegu Donggu, South Korea - Esiapolis",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,86,"Daejeon Seogu, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,87,"Hwaseong Dongtan, South Korea - Lotte Department Store",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,88,"Hwaseong Dongtan, South Korea - Granvia Star",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,89,"Donghae, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,90,"Gimcheon, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,91,"Guri, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,92,"Chungju, South Korea - Moda Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,93,"Mokpo, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,94,"Incheon Michuhol, South Korea - Alleyway",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,95,"Busan Namgu, South Korea - IFC",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,96,"Busan Dongnae, South Korea - Nongshim Hotel",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,97,"Busan Haewoondae, South Korea - Lotte Department Store",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,98,"Busan Gijang, South Korea - Lotte Premium Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,99,"Busan Yeonje, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,100,"Busan Haewoondae, South Korea - Paradise Hotel",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,101,"Buyeo, South Korea - Lotte Premium Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,102,"Bucheon, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,103,"Seongnam Bundang, South Korea - AK Plaza",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,104,"Samcheok, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,105,"Sangju, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,106,"Jeju Seogwipo, South Korea - Lotte Hotel",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,107,"Seoul Yeouido, South Korea - CCMM",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,108,"Seoul Gangnam, South Korea - Parnas",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,109,"Seoul Guro, South Korea - G Tower",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,110,"Seoul Geumcheon, South Korea - Mario Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,111,"Seoul Seocho, South Korea - Ssangyong Platinum",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,112,"Seoul Wangshimni, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,113,"Seoul Gangnam, South Korea - Center Field",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,114,"Seoul Apgujeong, South Korea - Andaz",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,115,"Seoul Yeouido, South Korea - IFC",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,116,"Seoul Yongsan, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,117,"Seoul Jamsil, South Korea - Lotte World Tower",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,118,"Seoul Jonggak, South Korea - Centropolis",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,119,"Seoul Gimpo Airport, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,120,"Seoul Jamsil, South Korea - Lotte World",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,121,"Seoul Sinlim, South Korea - Times Stream",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,122,"Seoul Gangnam, South Korea - Bithumb Finance Tower",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,123,"Seoul Gangbuk, South Korea - Paraspara",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,124,"Seoul Sinsa, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,125,"Seoul Cheongnyangri, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,126,"Seongnam Ori, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,127,"Seoul Seongsu, South Korea - D Tower",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,128,"Sejong Eojin, South Korea - AK Plaza",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,129,"Sejong Daepyeong, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,130,"Sokcho Seorak, South Korea - Hanwha Resort",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,131,"Sokcho, South Korea - Lotte Resort",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,132,"Seoul Songpa, South Korea - Sofitel",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,133,"Suwon Yeongtong, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,134,"Suwon, South Korea - Lotte Mall",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,135,"Seoul Suyu, South Korea - Episode Suyu",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,136,"Suncheon, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,137,"Daejeon Shintanjin, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,138,"Andong, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,139,"Anseong, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,140,"Anyang Pyeongchon, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,141,"Yangsan, South Korea - Oslo Park",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,142,"Yangyang, South Korea - Seolhaewon",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,143,"Yeosu, South Korea - Hiddenbay Hotel",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,144,"Yeoju, South Korea - SSG Premium Outlet",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,145,"Incheon Yeonsu, South Korea - The Starlit",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,146,"Incheon Songdo, South Korea - Triple Street",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,147,"Incheon Yeongjong, South Korea - Grand Hyatt West",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,148,"Wanju, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,149,"Seoul Yongsan, South Korea - Dragon City",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,150,"Yongin Giheung, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,151,"Yongin Pogok, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,152,"Uljin-gun, South Korea - Eupnae-ri",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,153,"Wonju, South Korea - Oak Valley",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,154,"Eumseong Daeso, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,155,"Euiwang, South Korea - Time Villas",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,156,"Uijeongbu, South Korea - Woorinara",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,157,"Inje, South Korea - Speedium",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,158,"Goyang Ilsan, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,159,"Goyang Ilsan, South Korea - N2Wash",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,160,"Imsil, South Korea - Cheese Theme Park",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,161,"Jangheung, South Korea - Water Science Museum",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,162,"Jeonju, South Korea - Mall of Hyoja",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,163,"Jeonju, South Korea - Migok Roastery",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,164,"Jecheon, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,165,"Jinju, South Korea - Lotte Mall",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,166,"Jincheon, South Korea - Root Square",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,167,"Changwon, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,168,"Cheonan, South Korea - Sono Belle",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,169,"Cheonan, South Korea - Central Church",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,170,"Cheongdo, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,171,"Incheon Cheongna, South Korea - Square7",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,172,"Cheongju Cheongwon, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,173,"Chuncheon, South Korea - ENTA 2022",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,174,"Chungju, South Korea - Home Mart",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,175,"Seongnam Pangyo, South Korea - KAKAO Azit",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,176,"Paju, South Korea - Munsterdam",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,177,"Seongnam Pangyo, South Korea - DeTerrace",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,178,"Seongnam Pangyo, South Korea - Tech1",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,179,"Pyeongchang, South Korea - Phoenix Park",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,180,"Pyeongtaek Songtan, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,181,"Pohang, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,182,"Hanam, South Korea - Starfield",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,183,"Hadong, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,184,"Hamyang, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,185,"Hwaseong Balan, South Korea",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea
+en,186,"Incheon Yeonsu, South Korea - Vada Ssong",[],[],[],[],false,0,[],,,2026-12-24,https://www.tesla.com/findus/list/superchargers/South%20Korea

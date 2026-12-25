@@ -1,0 +1,36 @@
+{
+  "directory": {
+    "ko": {
+      "list_rows": 186,
+      "wayfinding_rows": 71,
+      "field_counts": {
+        "floor": 67,
+        "zone": 7,
+        "gate": 1,
+        "parking": 2,
+        "ramp_note": 1
+      },
+      "restricted_hours_rows": 2,
+      "paired_wayfinding_rows": 6,
+      "remaining_wayfinding_rows": 65
+    },
+    "en": {
+      "list_rows": 186,
+      "wayfinding_rows": 0,
+      "field_counts": {
+        "floor": 0,
+        "zone": 0,
+        "gate": 0,
+        "parking": 0,
+        "ramp_note": 0
+      },
+      "restricted_hours_rows": 0
+    }
+  },
+  "detail_observations": 28,
+  "unique_detail_site_ids": 17,
+  "paired_sites": 11,
+  "capacity_matches": 11,
+  "wayfinding_differences": 6,
+  "customer_reports": 13
+}

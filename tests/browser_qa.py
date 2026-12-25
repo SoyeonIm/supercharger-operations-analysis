@@ -22,6 +22,13 @@ def main():
                 errors=[]
                 page.on("pageerror",lambda e:errors.append(str(e)))
                 page.goto(f"http://127.0.0.1:{server.server_port}/",wait_until="networkidle")
+                expect(page.locator(".decision-summary article")).to_have_count(3)
+                expect(page.locator("#coverage-chart .coverage-row")).to_have_count(2)
+                expect(page.locator("#coverage-chart")).to_contain_text("71 / 186")
+                expect(page.locator("#coverage-chart")).to_contain_text("0 / 186")
+                expect(page.locator(".queue-head strong")).to_have_text("65")
+                expect(page.locator("#approach [data-metric=koWay]")).to_have_text("71")
+                expect(page.locator("#evidence-register .receipt-links a")).to_have_count(3)
                 expect(page.locator("#operations .priority")).to_have_count(3)
                 expect(page.locator("#operations .kpi")).to_have_count(3)
                 expect(page.locator("footer, .eyebrow, .sources")).to_have_count(0)
